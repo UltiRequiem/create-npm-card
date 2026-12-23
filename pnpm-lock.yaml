@@ -945,8 +945,8 @@ packages:
     resolution: {integrity: sha512-jhIXaOzy1sb8IyocaruWSn1TjmnBVs8Ayhcy83rmxNJ8q2uWKCAj3CnJY+KpGSXCueAPc0i05kVvVKtP1t9S3g==}
     engines: {node: '>=10'}
 
-  handlebars@4.7.7:
-    resolution: {integrity: sha512-aAcXm5OAfE/8IXkcZvCepKU3VzW1/39Fb5ZuqMtgI/hT8X2YgoMvBY5dLhq/cpOvw7Lk1nK/UF71aLG/ZnVYRA==}
+  handlebars@4.7.10:
+    resolution: {integrity: sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -1891,7 +1891,7 @@ snapshots:
       execa: 5.1.1
       gitconfig: 2.0.8
       globby: 11.1.0
-      handlebars: 4.7.7
+      handlebars: 4.7.10
       is-utf8: 0.2.1
       license.js: 3.1.2
       slash: 3.0.0
@@ -2126,7 +2126,7 @@ snapshots:
       merge2: 1.4.1
       slash: 3.0.0
 
-  handlebars@4.7.7:
+  handlebars@4.7.10:
     dependencies:
       minimist: 1.2.8
       neo-async: 2.6.2
