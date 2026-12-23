@@ -182,8 +182,8 @@ importers:
 
 packages:
 
-  '@babel/runtime@7.17.8':
-    resolution: {integrity: sha512-dQpEpK0O9o6lj6oPu0gRDbbnk+4LeHlNcBpspf6Olzt3GIX4P1lWF1gS+pHLDFlaJvbR6q7jCfQ08zA4QJBnmA==}
+  '@babel/runtime@7.29.20':
+    resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
     engines: {node: '>=6.9.0'}
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -1244,9 +1244,6 @@ packages:
   regenerator-runtime@0.11.1:
     resolution: {integrity: sha512-MguG95oij0fC3QV3URf4V2SDYGJhJnJGqvIIgdECeODCT98wSWDAJ94SSuVpYQUoTcGUIL6L4yNB7j1DFFHSBg==}
 
-  regenerator-runtime@0.13.9:
-    resolution: {integrity: sha512-p3VT+cOEgxFsRRA9X4lkI1E+k2/CtnKtU4gcxyaCUreilL/vqI6CdZ3wxVUx3UOUg+gnUOQQcRI7BmSI656MYA==}
-
   require-directory@2.1.1:
     resolution: {integrity: sha512-fGxEI7+wsG9xrvdjsrlmL22OMTTiHRwAMroiEeMgq8gzoLC/PQr7RsRDSTLUg/bZAZtF+TVIkHc6/4RIKrui+Q==}
     engines: {node: '>=0.10.0'}
@@ -1510,9 +1507,7 @@ packages:
 
 snapshots:
 
-  '@babel/runtime@7.17.8':
-    dependencies:
-      regenerator-runtime: 0.13.9
+  '@babel/runtime@7.29.20': {}
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -2298,7 +2293,7 @@ snapshots:
 
   objnest@5.1.1:
     dependencies:
-      '@babel/runtime': 7.17.8
+      '@babel/runtime': 7.29.20
       abind: 1.0.5
       extend: 3.0.2
 
@@ -2376,8 +2371,6 @@ snapshots:
       resolve: 1.22.0
 
   regenerator-runtime@0.11.1: {}
-
-  regenerator-runtime@0.13.9: {}
 
   require-directory@2.1.1: {}
 
